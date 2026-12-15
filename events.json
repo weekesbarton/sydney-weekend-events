@@ -1,0 +1,603 @@
+{
+  "updated": "2026-12-14",
+  "events": [
+    {
+      "id": "barangaroo-markets-2026-12-18",
+      "dates": [
+        "2026-12-18",
+        "2027-01-01",
+        "2027-01-15"
+      ],
+      "name": "Barangaroo Markets",
+      "area": "Barangaroo",
+      "category": "Food / artisan market",
+      "cost": "Free",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/barangaroo-markets",
+      "notes": "10am–4pm; holiday session recheck",
+      "verification": "Council listing",
+      "priority": 3,
+      "photography": "Waterfront and food",
+      "change": ""
+    },
+    {
+      "id": "canterbury-night-market-2026-12-18",
+      "dates": [
+        "2026-12-18"
+      ],
+      "name": "Canterbury Night Market",
+      "area": "Canterbury",
+      "category": "Food / night market",
+      "cost": "Admission not stated",
+      "url": "https://www.cambridgemarkets.com.au/upcoming",
+      "notes": "5–9:30pm; racecourse entry may apply",
+      "verification": "Organiser calendar reconfirmed 10 Dec",
+      "priority": 3,
+      "photography": "Food and twilight",
+      "change": ""
+    },
+    {
+      "id": "illuminate-the-hills-2026-12-18",
+      "dates": [
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "name": "Illuminate the Hills",
+      "area": "Baulkham Hills",
+      "category": "Christmas lights",
+      "cost": "Free",
+      "url": "",
+      "notes": "Evening illuminated rose garden; not a market",
+      "verification": "Check council opening hours",
+      "priority": 3,
+      "photography": "Low light",
+      "change": ""
+    },
+    {
+      "id": "jolly-christmas-night-markets-2026-12-18",
+      "dates": [
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "name": "Jolly Christmas Night Markets",
+      "area": "Circular Quay / The Rocks",
+      "category": "Food / Christmas market",
+      "cost": "Free",
+      "url": "https://jollymarket.com.au/plan/",
+      "notes": "4–10:30pm; free live shows",
+      "verification": "Organiser reconfirmed 3 Dec",
+      "priority": 3,
+      "photography": "Harbour and night",
+      "change": ""
+    },
+    {
+      "id": "martin-place-christmas-markets-2026-12-18",
+      "dates": [
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "name": "Martin Place Christmas Markets",
+      "area": "Sydney CBD",
+      "category": "Food / Christmas market",
+      "cost": "Free",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-markets",
+      "notes": "11am–9:15pm",
+      "verification": "Organiser calendar reconfirmed 10 Dec",
+      "priority": 3,
+      "photography": "Food and night",
+      "change": ""
+    },
+    {
+      "id": "parramatta-christmas-markets-2026-12-18",
+      "dates": [
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "name": "Parramatta Christmas Markets",
+      "area": "Parramatta",
+      "category": "Food / artisan market",
+      "cost": "Free",
+      "url": "https://www.cityofparramatta.nsw.gov.au/council/latest-news/parramatta-lights-up-for-christmas",
+      "notes": "11am–9pm; Parramatta Square",
+      "verification": "Official listing checked 10 Dec",
+      "priority": 3,
+      "photography": "Food and street",
+      "change": ""
+    },
+    {
+      "id": "twilight-food-fair-2026-12-18",
+      "dates": [
+        "2026-12-18"
+      ],
+      "name": "Twilight Food Fair",
+      "area": "North Sydney",
+      "category": "Food festival",
+      "cost": "Admission TBC",
+      "url": "https://www.northsydney.nsw.gov.au/markets",
+      "notes": "4:30–8:30pm; Ted Mack Civic Park",
+      "verification": "Council confirmed",
+      "priority": 3,
+      "photography": "Food and twilight",
+      "change": "new"
+    },
+    {
+      "id": "carols-in-the-domain-2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "name": "Carols in the Domain",
+      "area": "Sydney CBD",
+      "category": "Community festival",
+      "cost": "Free lawn; paid reserved seating",
+      "url": "https://carolsinthedomain.com/about-carols/whats-on",
+      "notes": "From 1pm; main show approx 7:15pm; drone show",
+      "verification": "Organiser confirmed",
+      "priority": 3,
+      "photography": "Night crowds and drone show",
+      "change": "new"
+    },
+    {
+      "id": "comedy-all-stars-december-2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "name": "COMEDY ALL STARS December",
+      "area": "West Gosford",
+      "category": "Entertainment",
+      "cost": "Check tickets",
+      "url": "https://www.centralcoastwhatson.com.au/app/home?view=rails",
+      "notes": "8pm; Big Little Brewing",
+      "verification": "Local events listing",
+      "priority": 1,
+      "photography": "Check venue rules",
+      "change": ""
+    },
+    {
+      "id": "darling-harbour-christmas-festival-2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "name": "Darling Harbour Christmas Festival",
+      "area": "Darling Harbour",
+      "category": "Community festival",
+      "cost": "Free",
+      "url": "https://www.darlingharbour.com/whats-on/events/christmas-festival",
+      "notes": "4:30–9pm; Tumbalong Park; nearby 9pm fireworks",
+      "verification": "Official venue confirmed",
+      "priority": 3,
+      "photography": "Evening performances and fireworks",
+      "change": ""
+    },
+    {
+      "id": "eat-drink-nights-wentworth-point-2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "name": "Eat Drink Nights Wentworth Point",
+      "area": "Wentworth Point",
+      "category": "Food / night market",
+      "cost": "Not stated",
+      "url": "https://www.cambridgemarkets.com.au/upcoming",
+      "notes": "5–9pm",
+      "verification": "Organiser calendar reconfirmed 10 Dec",
+      "priority": 3,
+      "photography": "Evening market",
+      "change": ""
+    },
+    {
+      "id": "heritage-tour-of-the-coal-loader-2026-12-19",
+      "dates": [
+        "2026-12-19",
+        "2027-01-16",
+        "2027-02-06"
+      ],
+      "name": "Heritage tour of The Coal Loader",
+      "area": "Waverton",
+      "category": "Industrial heritage",
+      "cost": "Free",
+      "url": "https://www.northsydney.nsw.gov.au/events/event/446/heritage-tour-of-the-coal-loader",
+      "notes": "10:30am–noon; bookings preferred; later times recheck",
+      "verification": "Council recurring dates",
+      "priority": 2,
+      "photography": "Industrial architecture",
+      "change": "new"
+    },
+    {
+      "id": "northside-produce-market-2026-12-19",
+      "dates": [
+        "2026-12-19",
+        "2027-01-16",
+        "2027-02-06"
+      ],
+      "name": "Northside Produce Market",
+      "area": "North Sydney",
+      "category": "Food market",
+      "cost": "Free",
+      "url": "https://www.northsydney.nsw.gov.au/events/event/66/northside-produce-market",
+      "notes": "8am–noon; Ted Mack Civic Park",
+      "verification": "Council recurring schedule; holiday changes recheck",
+      "priority": 3,
+      "photography": "Food and market scenes",
+      "change": "new"
+    },
+    {
+      "id": "rouse-hill-cars-coffee-2026-12-19",
+      "dates": [
+        "2026-12-19",
+        "2027-01-16"
+      ],
+      "name": "Rouse Hill Cars & Coffee",
+      "area": "Rouse Hill",
+      "category": "Cars / motorcycles",
+      "cost": "Free vehicle entry; spectator fee not stated",
+      "url": "https://fiatclub.net.au/events.php",
+      "notes": "6:15am; Supercheap Auto, Commercial Rd",
+      "verification": "Club calendar; spectator arrangements recheck",
+      "priority": 3,
+      "photography": "Classic cars and bikes",
+      "change": "new"
+    },
+    {
+      "id": "surf-sand-and-cars-2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "name": "Surf Sand and Cars",
+      "area": "Budgewoi",
+      "category": "Cars / car meet",
+      "cost": "Not stated",
+      "url": "https://www.hrsm.com.au/event-details-registration/surf-sand-and-cars-2026-12-19-07-00",
+      "notes": "7–11am; Lakes Beach Cafe",
+      "verification": "Club confirmed date/time 30 Nov; spectator terms recheck",
+      "priority": 3,
+      "photography": "Static cars",
+      "change": ""
+    },
+    {
+      "id": "australian-demolition-derby-nsw-speedcars-2026-12-26",
+      "dates": [
+        "2026-12-26"
+      ],
+      "name": "Australian Demolition Derby / NSW Speedcars",
+      "area": "Eastern Creek",
+      "category": "Motorsport",
+      "cost": "TBC",
+      "url": "https://www.westernsydneyspeedway.com.au/pages/calendar/",
+      "notes": "Start time and spectator ticket details TBC",
+      "verification": "Official race calendar; spectator details unverified",
+      "priority": 3,
+      "photography": "Action and panning",
+      "change": ""
+    },
+    {
+      "id": "rolex-sydney-hobart-yacht-race-start-2026-12-26",
+      "dates": [
+        "2026-12-26"
+      ],
+      "name": "Rolex Sydney Hobart Yacht Race — start",
+      "area": "Sydney Harbour",
+      "category": "Sport / sailing",
+      "cost": "Free foreshore viewing",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/rolex-sydney-hobart-yacht-race",
+      "notes": "1pm race start",
+      "verification": "Official listing; recheck",
+      "priority": 2,
+      "photography": "Moving boats",
+      "change": ""
+    },
+    {
+      "id": "canterbury-night-market-new-year-s-day-2027-01-01",
+      "dates": [
+        "2027-01-01"
+      ],
+      "name": "Canterbury Night Market — New Year's Day",
+      "area": "Canterbury",
+      "category": "Food / night market",
+      "cost": "Admission not stated",
+      "url": "https://www.cambridgemarkets.com.au/markets/canterbury-night-market",
+      "notes": "5–9:30pm; racecourse entry may apply",
+      "verification": "Not reconfirmed on current calendar",
+      "priority": 3,
+      "photography": "Food and night",
+      "change": ""
+    },
+    {
+      "id": "sprintcars-nsw-speedcars-2027-01-01",
+      "dates": [
+        "2027-01-01"
+      ],
+      "name": "Sprintcars / NSW Speedcars",
+      "area": "Eastern Creek",
+      "category": "Motorsport",
+      "cost": "TBC",
+      "url": "https://www.westernsydneyspeedway.com.au/pages/calendar/",
+      "notes": "Start time and spectator ticket details TBC",
+      "verification": "Official race calendar; spectator details unverified",
+      "priority": 3,
+      "photography": "Action and panning",
+      "change": ""
+    },
+    {
+      "id": "maroubra-beach-markets-2027-01-02",
+      "dates": [
+        "2027-01-02"
+      ],
+      "name": "Maroubra Beach Markets",
+      "area": "Maroubra",
+      "category": "Market",
+      "cost": "Not stated",
+      "url": "https://www.cambridgemarkets.com.au/markets",
+      "notes": "8am–2pm",
+      "verification": "Organiser calendar confirmed",
+      "priority": 2,
+      "photography": "Coastal market",
+      "change": ""
+    },
+    {
+      "id": "hars-aviation-museum-tarmac-days-2027-01-08",
+      "dates": [
+        "2027-01-08",
+        "2027-01-09"
+      ],
+      "name": "HARS Aviation Museum Tarmac Days",
+      "area": "Albion Park Rail",
+      "category": "Aviation",
+      "cost": "$15–$80 listed",
+      "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/nsw-events/hars-aviation-museum-tarmac-days",
+      "notes": "Hours TBC; heritage aircraft",
+      "verification": "NSW Government and ATDW dates confirmed",
+      "priority": 3,
+      "photography": "Aircraft",
+      "change": "new"
+    },
+    {
+      "id": "the-yard-sydney-festival-2027-01-08",
+      "dates": [
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-22",
+        "2027-01-23"
+      ],
+      "name": "The Yard — Sydney Festival",
+      "area": "Barangaroo",
+      "category": "Food / arts festival",
+      "cost": "Free entry",
+      "url": "https://www.barangaroo.com/whats-on/events/the-yard-sydney-festival",
+      "notes": "Hours TBC; food extra",
+      "verification": "Official venue date range",
+      "priority": 3,
+      "photography": "Harbour and food",
+      "change": ""
+    },
+    {
+      "id": "australian-solo-championship-final-2027-01-09",
+      "dates": [
+        "2027-01-09"
+      ],
+      "name": "Australian Solo Championship Final",
+      "area": "Eastern Creek",
+      "category": "Motorsport",
+      "cost": "TBC",
+      "url": "https://www.westernsydneyspeedway.com.au/pages/calendar/",
+      "notes": "Start time and spectator ticket details TBC",
+      "verification": "Official race calendar; spectator details unverified",
+      "priority": 3,
+      "photography": "Action and panning",
+      "change": ""
+    },
+    {
+      "id": "epping-model-railway-open-day-2027-01-09",
+      "dates": [
+        "2027-01-09"
+      ],
+      "name": "Epping Model Railway Open Day",
+      "area": "Epping",
+      "category": "Model railway / hobby",
+      "cost": "Free reported; confirm January",
+      "url": "https://www.eppingmodelrailway.org.au/activities/",
+      "notes": "10am–2:30pm; 11am beginner clinic; register interest",
+      "verification": "Club confirmed; interested visitors welcome",
+      "priority": 3,
+      "photography": "Model railway detail",
+      "change": ""
+    },
+    {
+      "id": "future-fiestas-public-parade-2027-01-09",
+      "dates": [
+        "2027-01-09",
+        "2027-01-23"
+      ],
+      "name": "Future Fiestas — public parade",
+      "area": "Darling Harbour",
+      "category": "Community / art festival",
+      "cost": "Free",
+      "url": "https://www.sydneyfestival.org.au/events/future-fiestas",
+      "notes": "5–6pm; Palm Grove",
+      "verification": "Official listing checked 30 Nov",
+      "priority": 3,
+      "photography": "Moving subjects and costumes",
+      "change": ""
+    },
+    {
+      "id": "tuned-official-start-of-year-meet-2027-01-09",
+      "dates": [
+        "2027-01-09"
+      ],
+      "name": "Tuned Official Start of Year Meet",
+      "area": "Eastern Creek",
+      "category": "Car meet / drifting",
+      "cost": "$20 online / $25 gate reported",
+      "url": "https://stayhappening.com/e/tuned-2027-official-start-of-year-meet-E2IT05RNJ2S",
+      "notes": "6–10pm; Sydney Motorsport Park",
+      "verification": "Reproduced host announcement; direct ticket page unverified",
+      "priority": 3,
+      "photography": "Static cars and drift action",
+      "change": ""
+    },
+    {
+      "id": "canterbury-night-market-15-january-2027-01-15",
+      "dates": [
+        "2027-01-15"
+      ],
+      "name": "Canterbury Night Market — 15 January",
+      "area": "Canterbury",
+      "category": "Food / night market",
+      "cost": "Admission not stated",
+      "url": "https://www.cambridgemarkets.com.au/markets/canterbury-night-market",
+      "notes": "5–9:30pm; racecourse entry may apply",
+      "verification": "Not reconfirmed on current calendar",
+      "priority": 3,
+      "photography": "Food and night",
+      "change": ""
+    },
+    {
+      "id": "waynapuni-pools-public-art-park-2027-01-15",
+      "dates": [
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-22",
+        "2027-01-23"
+      ],
+      "name": "Waynapuni Pools — public art park",
+      "area": "Barangaroo",
+      "category": "Art / automotive installation",
+      "cost": "Free viewing; experience $49–79 + fee",
+      "url": "https://www.sydneyfestival.org.au/events/waynapuni-pools",
+      "notes": "Viewing hours TBC; respect bathing privacy",
+      "verification": "Organiser confirms date range",
+      "priority": 3,
+      "photography": "Repurposed Falcons and Commodores; permission required",
+      "change": ""
+    },
+    {
+      "id": "dangerous-goods-xxl-festival-2027-01-16",
+      "dates": [
+        "2027-01-16"
+      ],
+      "name": "Dangerous Goods XXL Festival",
+      "area": "Sydney Olympic Park",
+      "category": "Concert",
+      "cost": "Ticket price TBC",
+      "url": "https://www.sydneyolympicpark.nsw.gov.au/things-to-see-and-do/dangerous-goods-xxl-festival",
+      "notes": "Sydney Showground; time TBC",
+      "verification": "Official listing checked 30 Nov",
+      "priority": 1,
+      "photography": "Venue rules apply",
+      "change": ""
+    },
+    {
+      "id": "sprintcars-late-models-nsw-speedcars-2027-01-16",
+      "dates": [
+        "2027-01-16"
+      ],
+      "name": "Sprintcars / Late Models / NSW Speedcars",
+      "area": "Eastern Creek",
+      "category": "Motorsport",
+      "cost": "TBC",
+      "url": "https://www.westernsydneyspeedway.com.au/pages/calendar/",
+      "notes": "Start time and spectator ticket details TBC",
+      "verification": "Official race calendar; spectator details unverified",
+      "priority": 3,
+      "photography": "Action and panning",
+      "change": ""
+    },
+    {
+      "id": "the-card-lounge-2027-01-16",
+      "dates": [
+        "2027-01-16"
+      ],
+      "name": "The Card Lounge",
+      "area": "Revesby",
+      "category": "Collectibles / hobby",
+      "cost": "Adult $5–20 + fee",
+      "url": "https://events.humanitix.com/thecardlounge-rwc2027-jan16th",
+      "notes": "10am–5:30pm; general entry from 11am; ID required",
+      "verification": "Official listing checked 10 Dec",
+      "priority": 3,
+      "photography": "Collectible details with permission",
+      "change": ""
+    },
+    {
+      "id": "htid-2027-2027-01-23",
+      "dates": [
+        "2027-01-23"
+      ],
+      "name": "HTID 2027",
+      "area": "Sydney Olympic Park",
+      "category": "Concert",
+      "cost": "Ticket price TBC",
+      "url": "https://www.sopa.nsw.gov.au/things-to-see-and-do/htid",
+      "notes": "Sydney Showground; time TBC",
+      "verification": "Official listing checked 30 Nov",
+      "priority": 1,
+      "photography": "Venue rules apply",
+      "change": ""
+    },
+    {
+      "id": "parramatta-city-nationals-2027-01-29",
+      "dates": [
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "name": "Parramatta City Nationals",
+      "area": "Eastern Creek",
+      "category": "Motorsport",
+      "cost": "TBC",
+      "url": "https://www.westernsydneyspeedway.com.au/pages/calendar/",
+      "notes": "Start time and spectator ticket details TBC",
+      "verification": "Official race calendar; spectator details unverified",
+      "priority": 3,
+      "photography": "Action and panning",
+      "change": ""
+    },
+    {
+      "id": "bankstown-lunar-new-year-2027-01-30",
+      "dates": [
+        "2027-01-30"
+      ],
+      "name": "Bankstown Lunar New Year",
+      "area": "Bankstown",
+      "category": "Food / community festival",
+      "cost": "Free",
+      "url": "https://www.cbcity.nsw.gov.au/bankstown-lunar-new-year",
+      "notes": "4–9pm; Griffith Park",
+      "verification": "Council confirmed",
+      "priority": 3,
+      "photography": "Cultural performances and food",
+      "change": ""
+    },
+    {
+      "id": "hrsm-chilling-in-the-hunter-2027-01-30",
+      "dates": [
+        "2027-01-30"
+      ],
+      "name": "HRSM Chilling in the Hunter",
+      "area": "Nulkaba",
+      "category": "Cars / motorcycles",
+      "cost": "Not stated",
+      "url": "https://www.hrsm.com.au/events",
+      "notes": "4–7pm; 247 Wine Country Drive; bikes welcome",
+      "verification": "Official listing checked 10 Dec",
+      "priority": 3,
+      "photography": "Static cars and bikes",
+      "change": ""
+    },
+    {
+      "id": "sydney-lunar-streets-2027-02-06",
+      "dates": [
+        "2027-02-06"
+      ],
+      "name": "Sydney Lunar Streets",
+      "area": "Haymarket",
+      "category": "Food / street festival",
+      "cost": "Free",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-lunar-streets",
+      "notes": "5–10pm; lion dances, lanterns, street food",
+      "verification": "Council confirmed",
+      "priority": 3,
+      "photography": "Street and low light",
+      "change": "new"
+    }
+  ]
+}
